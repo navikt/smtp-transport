@@ -1,4 +1,4 @@
-FROM europe-north1-docker.pkg.dev/cgr-nav/pull-through/nav.no/jre:openjdk-21@sha256:385e67290ebf9c9ec97d9fe7edf861538d89673172014fe16e93db2d59c08246
+FROM europe-north1-docker.pkg.dev/cgr-nav/pull-through/nav.no/jre:openjdk-21@sha256:f472d9fee6d9d040e76e325bfc4edc5a4874b25e468d7fc28d04dd02f6aa9b8d
 
 COPY build/libs/app.jar /app/app.jar
 COPY build/generated/migrations /app/migrations
