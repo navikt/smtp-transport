@@ -11,7 +11,7 @@ spec:
     cleanupPolicy: delete
     maxMessageBytes: 1048588
     minimumInSyncReplicas: 2
-    partitions: 1
+    partitions: 2
     replication: 3
     retentionBytes: -1
     retentionHours: 672
@@ -42,7 +42,7 @@ spec:
     cleanupPolicy: delete
     maxMessageBytes: 1048588
     minimumInSyncReplicas: 2
-    partitions: 1
+    partitions: 2
     replication: 3
     retentionBytes: -1
     retentionHours: 672
